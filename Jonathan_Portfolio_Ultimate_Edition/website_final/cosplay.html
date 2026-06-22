@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cosplay — Jonathan Noah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">JN</div>
+    <ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="beatbox.html">Beatbox</a></li>
+<li><a href="editing.html">Editing</a></li>
+<li><a href="art.html">Art</a></li>
+<li><a href="cosplay.html" class="active">Cosplay</a></li>
+<li><a href="esports.html">Esports</a></li>
+<li><a href="achievements.html">Achievements</a></li>
+</ul>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="page-hero-bg">COSPLAY</div>
+    <p class="page-hero-tag">— Bringing Characters to Life</p>
+    <h1>COSPLAY</h1>
+    <p>Every costume is handcrafted. Every character is lived in. Every stage is owned.</p>
+  </section>
+
+  <div class="section-container">
+
+    <div class="fade-in" style="max-width:700px;margin-bottom:4rem;">
+      <p style="font-size:0.95rem;line-height:1.9;color:#aaa;">Jonathan doesn't just wear costumes — he builds them, embodies them, and performs them on some of India's biggest convention stages. From handmade armour to full body makeup, every detail is crafted with passion and precision. A competition winner and national finalist, his cosplay is a full creative performance.</p>
+    </div>
+
+    <!-- EVENTS ATTENDED -->
+    <div class="fade-in" style="margin-bottom:5rem;">
+      <p style="font-size:0.72rem;letter-spacing:3px;text-transform:uppercase;color:var(--accent);margin-bottom:1rem;">— Events Attended</p>
+      <div class="cosplay-events">
+        <span class="event-badge">Mumbai Comic Con</span>
+        <span class="event-badge">Hyderabad Comic Con</span>
+        <span class="event-badge">Pune Comic Con</span>
+        <span class="event-badge">Anime India Mumbai</span>
+        <span class="event-badge win">🥇 Anime Fusion Pune — 1st Place</span>
+        <span class="event-badge win">🏆 Anime India Mumbai — Top 10 National Finalist</span>
+      </div>
+    </div>
+
+    <!-- JOTARO KUJO SECTION -->
+    <div class="cosplay-section fade-in">
+      <div class="cosplay-section-header">
+        <h2>JOTARO KUJO</h2>
+        <span class="cosplay-char-tag">JoJo's Bizarre Adventure · Star Platinum</span>
+      </div>
+
+      <div style="max-width:650px;margin-bottom:2rem;">
+        <p style="font-size:0.9rem;line-height:1.8;color:#aaa;">Full face makeup, handcrafted hat, gold chain, and the iconic long coat. Jonathan brought Jotaro Kujo to life across multiple stages — performing at Hyderabad Comic Con and Anime India Mumbai, commanding the stage with that unmistakable JoJo energy. The Star Platinum prop and face paint were all crafted by hand. This costume won 1st place at Anime Fusion Pune, where Jonathan was awarded a ₹10,000 prize cheque by the Japanese delegation.</p>
+      </div>
+
+      <div class="cosplay-events" style="margin-bottom:2rem;">
+        <span class="event-badge">Hyderabad Comic Con</span>
+        <span class="event-badge">Anime India Mumbai</span>
+        <span class="event-badge win">🥇 1st Place — Anime Fusion Pune</span>
+        <span class="event-badge win">💰 ₹10,000 Prize</span>
+      </div>
+
+      <div style="margin-bottom:2rem;">
+        <p style="font-size:0.68rem;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:0.8rem;font-family:var(--font-display);font-weight:600;">— Stage Performance</p>
+        <a href="https://drive.google.com/file/d/1xvQEdYRRu9-Ys5ViKg1qrjN0Ku9cS_DI/view?usp=drive_link" target="_blank" class="cta-btn" style="background:transparent;border:1px solid var(--accent);color:var(--accent);">▶ Watch Jotaro Stage Performance</a>
+      </div>
+
+      <div class="cosplay-gallery">
+        <div class="cosplay-photo" onclick="openLightbox('images/cos1.jpeg')">
+          <img src="images/cos1.jpeg" alt="Jotaro Kujo at Hyderabad Comic Con"/>
+        </div>
+        <div class="cosplay-photo" onclick="openLightbox('images/cos2.jpeg')">
+          <img src="images/cos2.jpeg" alt="Jotaro Kujo at Anime India"/>
+        </div>
+        <div class="cosplay-photo" onclick="openLightbox('images/cos3.jpeg')">
+          <img src="images/cos3.jpeg" alt="Jotaro Kujo — Stage Pose"/>
+        </div>
+        <div class="cosplay-photo" onclick="openLightbox('images/cos4.jpeg')">
+          <img src="images/cos4.jpeg" alt="Jotaro Kujo — Face Makeup Detail"/>
+        </div>
+      </div>
+
+      <!-- WIN HIGHLIGHT -->
+      <div style="margin-top:3rem;background:var(--bg3);padding:2.5rem;border-left:4px solid var(--accent);display:flex;align-items:center;gap:2.5rem;flex-wrap:wrap;">
+        <img src="images/win.jpeg" alt="Anime Fusion Win" style="width:220px;height:160px;object-fit:cover;border:1px solid rgba(232,197,71,0.3);flex-shrink:0;"/>
+        <div>
+          <p style="font-size:0.7rem;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:0.4rem;">🥇 Winner</p>
+          <h3 style="font-family:var(--font-display);font-size:2rem;letter-spacing:3px;margin-bottom:0.5rem;">ANIME FUSION PUNE</h3>
+          <p style="color:var(--muted);font-size:0.85rem;line-height:1.7;">Awarded 1st place at the Anime Fusion Pune Cosplay Competition as Jotaro Kujo — receiving a ₹10,000 prize cheque, presented by the Japanese delegation. A moment that marks Jonathan as one of India's top cosplay performers.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- DIVIDER -->
+    <div style="height:1px;background:rgba(232,197,71,0.1);margin-bottom:5rem;"></div>
+
+    <!-- MADARA UCHIHA SECTION -->
+    <div class="cosplay-section fade-in">
+      <div class="cosplay-section-header">
+        <h2>MADARA UCHIHA</h2>
+        <span class="cosplay-char-tag">Naruto · The Legendary Shinobi</span>
+      </div>
+
+      <div style="max-width:650px;margin-bottom:2rem;">
+        <p style="font-size:0.9rem;line-height:1.8;color:#aaa;">Handmade red armour, giant gunbai prop, full wig, and authentic shinobi gear — Jonathan's Madara Uchiha is a masterpiece of craftsmanship. He reached the Top 10 as a national finalist at Anime India Mumbai, competing against cosplayers from across India. Featured by Comic Con India and multiple anime pages.</p>
+      </div>
+
+      <div class="cosplay-events" style="margin-bottom:2rem;">
+        <span class="event-badge">Anime India Mumbai</span>
+        <span class="event-badge">Pune Comic Con</span>
+        <span class="event-badge win">🏆 Top 10 National — Anime India Mumbai</span>
+      </div>
+
+      <div style="margin-bottom:2rem;">
+        <p style="font-size:0.68rem;letter-spacing:2px;text-transform:uppercase;color:var(--accent2);margin-bottom:0.8rem;font-family:var(--font-display);font-weight:600;">— Stage Performance</p>
+        <a href="https://drive.google.com/file/d/1yn1BgfpH4trbexg6QRin8WTgWIq8_8r7/view?usp=drive_link" target="_blank" class="cta-btn" style="background:transparent;border:1px solid var(--accent2);color:var(--accent2);">▶ Watch Madara Stage Performance</a>
+      </div>
+
+      <div class="cosplay-gallery">
+        <div class="cosplay-photo" onclick="openLightbox('images/cos5.jpeg')">
+          <img src="images/cos5.jpeg" alt="Madara Uchiha — Full Costume"/>
+        </div>
+        <div class="cosplay-photo" onclick="openLightbox('images/cos6.jpeg')">
+          <img src="images/cos6.jpeg" alt="Madara Uchiha — Pune Comic Con Stage"/>
+        </div>
+        <div class="cosplay-photo" onclick="openLightbox('images/cos7.jpeg')">
+          <img src="images/cos7.jpeg" alt="Madara Uchiha — Fan Photo"/>
+        </div>
+        <div class="cosplay-photo" onclick="openLightbox('images/cos8.jpeg')">
+          <img src="images/cos8.jpeg" alt="Jonathan Noah as Madara Uchiha — Side by Side"/>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <div class="lightbox-close" onclick="closeLightbox()">✕</div>
+    <img src="" id="lightbox-img" alt="Cosplay Photo"/>
+  </div>
+
+    <footer class="footer">
+    <div class="footer-logo">JN</div>
+    <p class="footer-tagline">Creating. Performing. Inspiring.</p>
+    <div class="footer-socials">
+      <a href="https://www.instagram.com/noahh_434" target="_blank">📸 @noahh_434</a>
+      <a href="https://www.instagram.com/panda.bbx21" target="_blank">🎤 @panda.bbx21</a>
+      <a href="https://www.instagram.com/noah_edits21" target="_blank">🎬 @noah_edits21</a>
+      <a href="https://www.instagram.com/mrx.esports_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">🎮 @mrx.esports_</a>
+      <a href="https://youtu.be/ZwNWoFqNQ10" target="_blank">▶ Time Bomb (GBB 2026)</a>
+      <a href="mailto:noahj21221@gmail.com">✉️ noahj21221@gmail.com</a>
+    </div>
+    <p class="footer-copy">© 2026 Jonathan Noah. All rights reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
+<a href="#" class="scroll-top">↑</a>
+</body>
+</html>

@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gaming &amp; Esports — Jonathan Noah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+
+    /* ═══════════════════════════════════════════
+       ESPORTS PAGE — RED & GOLD GAMING AESTHETIC
+    ═══════════════════════════════════════════ */
+
+    /* Page-level dark gaming bg */
+    body { background: #080808; }
+
+    /* ── HERO ── */
+    .esports-hero {
+      min-height: 46vh;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: flex-end;
+      padding: 9rem 3rem 3.5rem;
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(160deg, #0e0505 0%, #100808 50%, #0a0a0a 100%);
+      border-bottom: 1px solid rgba(220,30,30,0.25);
+    }
+
+    /* Animated red scan-line glow */
+    .esports-hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background:
+        linear-gradient(0deg, rgba(220,30,30,0.08) 0%, transparent 40%),
+        repeating-linear-gradient(
+          90deg,
+          transparent,
+          transparent 60px,
+          rgba(220,30,30,0.015) 60px,
+          rgba(220,30,30,0.015) 61px
+        );
+      pointer-events: none;
+    }
+
+    .esports-hero-bg-text {
+      position: absolute;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(9rem, 22vw, 26rem);
+      color: rgba(220,30,30,0.045);
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      white-space: nowrap;
+      pointer-events: none;
+      letter-spacing: 0.06em;
+    }
+
+    .esports-hero-tag {
+      font-family: var(--font-display);
+      font-size: 0.66rem;
+      font-weight: 700;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-bottom: 0.7rem;
+      position: relative; z-index: 2;
+      background: linear-gradient(90deg, #dc1e1e, #e8c547);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .esports-hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(3rem, 8.5vw, 7rem);
+      font-weight: 700;
+      letter-spacing: -1px;
+      line-height: 1;
+      position: relative; z-index: 2;
+      background: linear-gradient(135deg, #ff2020 0%, #dc1e1e 30%, #e8c547 70%, #f5d87a 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .esports-hero-sub {
+      margin-top: 1rem;
+      color: #888;
+      font-size: 0.9rem;
+      position: relative; z-index: 2;
+      max-width: 560px;
+      line-height: 1.7;
+    }
+
+    /* ── SECTION CONTAINER ── */
+    .esports-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 5rem 3rem;
+    }
+
+    /* ── IDENTITY CARD ── */
+    .esports-identity {
+      display: grid;
+      grid-template-columns: 1fr 340px;
+      gap: 4rem;
+      align-items: start;
+      margin-bottom: 5rem;
+    }
+
+    /* Team + Role block */
+    .esports-id-left {}
+
+    .esports-team-label {
+      font-family: var(--font-display);
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: #888;
+      margin-bottom: 0.4rem;
+    }
+
+    .esports-team-name {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 5vw, 4rem);
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      line-height: 1;
+      margin-bottom: 0.6rem;
+      background: linear-gradient(135deg, #ff2020, #dc1e1e 40%, #e8c547 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .esports-role-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .esports-role-tag {
+      font-family: var(--font-display);
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      padding: 0.35rem 1rem;
+      border-radius: 2px;
+    }
+
+    .esports-role-tag.red {
+      background: rgba(220,30,30,0.12);
+      border: 1px solid rgba(220,30,30,0.45);
+      color: #ff4040;
+    }
+
+    .esports-role-tag.gold {
+      background: rgba(232,197,71,0.1);
+      border: 1px solid rgba(232,197,71,0.4);
+      color: #e8c547;
+    }
+
+    /* Games played grid */
+    .esports-games-label {
+      font-family: var(--font-display);
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #888;
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid rgba(220,30,30,0.15);
+    }
+
+    .esports-games-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 1px;
+      background: rgba(220,30,30,0.1);
+      margin-bottom: 2.5rem;
+    }
+
+    .esports-game-card {
+      background: #111;
+      padding: 1.2rem 1rem;
+      text-align: center;
+      transition: background 0.2s;
+      border-top: 2px solid transparent;
+    }
+
+    .esports-game-card:hover {
+      background: #1a0a0a;
+      border-top-color: #dc1e1e;
+    }
+
+    .esports-game-icon { font-size: 1.6rem; display: block; margin-bottom: 0.4rem; }
+
+    .esports-game-name {
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: #ddd;
+    }
+
+    .esports-game-level {
+      font-size: 0.6rem;
+      letter-spacing: 1px;
+      color: #666;
+      margin-top: 0.2rem;
+    }
+
+    /* Bio block */
+    .esports-bio-block {
+      font-size: 0.92rem;
+      line-height: 1.9;
+      color: #999;
+      padding: 1.8rem 2rem;
+      background: rgba(220,30,30,0.04);
+      border-left: 3px solid #dc1e1e;
+      margin-bottom: 2.5rem;
+      position: relative;
+    }
+
+    .esports-bio-block::before {
+      content: '❝';
+      position: absolute;
+      top: 0.5rem; left: 0.5rem;
+      font-size: 2rem;
+      color: rgba(220,30,30,0.12);
+      font-family: serif;
+    }
+
+    /* Bullets */
+    .esports-bullets {
+      list-style: none;
+      margin-bottom: 2.5rem;
+    }
+
+    .esports-bullets li {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      font-size: 0.87rem;
+      color: #bbb;
+      line-height: 1.7;
+      padding: 0.7rem 0;
+      border-bottom: 1px solid rgba(220,30,30,0.08);
+    }
+
+    .esports-bullets li:last-child { border-bottom: none; }
+
+    .e-bullet-icon {
+      color: #dc1e1e;
+      font-family: var(--font-display);
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 3px;
+      font-size: 0.9rem;
+    }
+
+    /* ── LOGO COLUMN ── */
+    .esports-logo-col {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      align-items: center;
+      position: sticky;
+      top: 6rem;
+    }
+
+    .mrx-logo-wrap {
+      width: 100%;
+      border: 2px solid rgba(220,30,30,0.3);
+      border-radius: 4px;
+      overflow: hidden;
+      position: relative;
+      transition: border-color 0.3s, transform 0.3s;
+    }
+
+    .mrx-logo-wrap:hover {
+      border-color: rgba(232,197,71,0.5);
+      transform: scale(1.02);
+    }
+
+    .mrx-logo-wrap::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(180deg, transparent 60%, rgba(220,30,30,0.25) 100%);
+      pointer-events: none;
+    }
+
+    .mrx-logo-img {
+      width: 100%;
+      display: block;
+    }
+
+    /* Social links panel */
+    .esports-socials-panel {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      border: 1px solid rgba(220,30,30,0.18);
+      overflow: hidden;
+    }
+
+    .esports-social-link {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1rem 1.2rem;
+      background: #111;
+      border-bottom: 1px solid rgba(220,30,30,0.1);
+      transition: background 0.2s;
+      cursor: pointer;
+    }
+
+    .esports-social-link:last-child { border-bottom: none; }
+    .esports-social-link:hover { background: #1a0a0a; }
+
+    .esports-social-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    .esports-social-icon.instagram {
+      background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+    }
+
+    .esports-social-icon.youtube {
+      background: #FF0000;
+    }
+
+    .esports-social-icon svg {
+      width: 20px;
+      height: 20px;
+      fill: white;
+    }
+
+    .esports-social-meta { flex: 1; }
+
+    .esports-social-platform {
+      font-family: var(--font-display);
+      font-size: 0.58rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #666;
+      display: block;
+      margin-bottom: 0.15rem;
+    }
+
+    .esports-social-handle {
+      font-family: var(--font-display);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #ddd;
+      letter-spacing: 0.3px;
+    }
+
+    .esports-social-arrow {
+      color: #444;
+      font-size: 0.9rem;
+      transition: color 0.2s, transform 0.2s;
+    }
+
+    .esports-social-link:hover .esports-social-arrow {
+      color: #e8c547;
+      transform: translateX(3px);
+    }
+
+    /* ── STATS STRIP ── */
+    .esports-stats-strip {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 1px;
+      background: rgba(220,30,30,0.12);
+      border: 1px solid rgba(220,30,30,0.12);
+      margin-bottom: 5rem;
+    }
+
+    .esports-stat {
+      background: #0e0e0e;
+      padding: 2rem 1rem;
+      text-align: center;
+      border-top: 3px solid transparent;
+      transition: border-color 0.3s, background 0.3s;
+    }
+
+    .esports-stat:hover {
+      background: #130808;
+      border-top-color: #dc1e1e;
+    }
+
+    .esports-stat-num {
+      font-family: var(--font-display);
+      font-size: 1.9rem;
+      font-weight: 700;
+      display: block;
+      line-height: 1;
+      margin-bottom: 0.4rem;
+      background: linear-gradient(135deg, #ff3030, #e8c547);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .esports-stat-label {
+      font-family: var(--font-display);
+      font-size: 0.56rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #666;
+    }
+
+    /* ── SECTION DIVIDER ── */
+    .esports-section-header {
+      margin-bottom: 2.5rem;
+    }
+
+    .esports-section-eyebrow {
+      font-family: var(--font-display);
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-bottom: 0.6rem;
+      background: linear-gradient(90deg, #dc1e1e, #e8c547);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .esports-section-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 4vw, 3rem);
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      color: var(--white);
+      position: relative;
+      display: inline-block;
+    }
+
+    .esports-section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -8px; left: 0;
+      width: 50px; height: 3px;
+      background: linear-gradient(90deg, #dc1e1e, #e8c547);
+    }
+
+    /* ── MONTAGES GRID ── */
+    .montages-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1px;
+      background: rgba(220,30,30,0.12);
+      border: 1px solid rgba(220,30,30,0.12);
+      margin-bottom: 3rem;
+    }
+
+    .montage-card {
+      display: flex;
+      align-items: center;
+      gap: 1.2rem;
+      padding: 1.4rem 1.6rem;
+      background: #0e0e0e;
+      transition: background 0.25s;
+      border-bottom: 2px solid transparent;
+      cursor: pointer;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .montage-card:hover {
+      background: #150808;
+      border-bottom-color: #dc1e1e;
+    }
+
+    .montage-play {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #dc1e1e;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      flex-shrink: 0;
+      transition: background 0.25s, transform 0.25s;
+    }
+
+    .montage-card:hover .montage-play {
+      background: #e8c547;
+      color: #000;
+      transform: scale(1.1);
+    }
+
+    .montage-card.channel .montage-play {
+      background: #FF0000;
+    }
+
+    .montage-card.channel:hover .montage-play {
+      background: #e8c547;
+      color: #000;
+    }
+
+    .montage-meta { display: flex; flex-direction: column; gap: 0.25rem; }
+
+    .montage-platform {
+      font-family: var(--font-display);
+      font-size: 0.56rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #dc1e1e;
+    }
+
+    .montage-card.channel .montage-platform { color: #FF0000; }
+
+    .montage-title {
+      font-family: var(--font-display);
+      font-size: 0.88rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      color: #ddd;
+      line-height: 1.3;
+    }
+
+    /* ── TIMELINE ── */
+    .esports-timeline { margin-bottom: 5rem; }
+
+    .esports-timeline-item {
+      display: flex;
+      gap: 2rem;
+      align-items: flex-start;
+      padding: 2rem 0;
+      border-bottom: 1px solid rgba(220,30,30,0.08);
+      position: relative;
+    }
+
+    .esports-timeline-item:last-child { border-bottom: none; }
+
+    .esports-timeline-item::before {
+      content: '';
+      position: absolute;
+      left: 23px; top: 0; bottom: 0;
+      width: 1px;
+      background: rgba(220,30,30,0.15);
+      z-index: 0;
+    }
+
+    .esports-timeline-item:first-child::before { top: 3rem; }
+    .esports-timeline-item:last-child::before { bottom: calc(100% - 3rem); }
+
+    .esports-timeline-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: rgba(220,30,30,0.1);
+      border: 1px solid rgba(220,30,30,0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+      position: relative; z-index: 1;
+    }
+
+    .esports-timeline-body { flex: 1; }
+
+    .etag {
+      font-family: var(--font-display);
+      font-size: 0.58rem;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: #dc1e1e;
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .esports-timeline-body h3 {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      color: var(--white);
+      margin-bottom: 0.5rem;
+      background: linear-gradient(90deg, #ffffff, #e8c547);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .esports-timeline-body p {
+      font-size: 0.87rem;
+      line-height: 1.75;
+      color: #888;
+    }
+
+    /* ── CTA BLOCK ── */
+    .esports-cta-block {
+      background: linear-gradient(135deg, #110505, #0e0e0e);
+      border: 1px solid rgba(220,30,30,0.2);
+      border-left: 4px solid #dc1e1e;
+      padding: 2.5rem;
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin-bottom: 5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .esports-cta-block::before {
+      content: '🎮';
+      position: absolute;
+      right: 2rem; top: 50%;
+      transform: translateY(-50%);
+      font-size: 6rem;
+      opacity: 0.06;
+      pointer-events: none;
+    }
+
+    .esports-cta-block img {
+      width: 90px;
+      height: 90px;
+      object-fit: cover;
+      border-radius: 4px;
+      border: 1px solid rgba(220,30,30,0.4);
+      flex-shrink: 0;
+    }
+
+    .esports-cta-text h3 {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+      background: linear-gradient(90deg, #ff3030, #e8c547);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .esports-cta-text p {
+      font-size: 0.87rem;
+      color: #888;
+      line-height: 1.7;
+      margin-bottom: 1.2rem;
+    }
+
+    .esports-cta-btns {
+      display: flex;
+      gap: 0.8rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-red {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.6rem;
+      background: #dc1e1e;
+      color: #fff;
+      font-family: var(--font-display);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      border-radius: 2px;
+      transition: background 0.25s, transform 0.25s;
+    }
+    .btn-red:hover { background: #ff2020; transform: translateY(-2px); }
+
+    .btn-gold {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.6rem;
+      background: transparent;
+      color: #e8c547;
+      border: 1px solid #e8c547;
+      font-family: var(--font-display);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      border-radius: 2px;
+      transition: background 0.25s, color 0.25s, transform 0.25s;
+    }
+    .btn-gold:hover { background: #e8c547; color: #000; transform: translateY(-2px); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 1000px) {
+      .esports-identity { grid-template-columns: 1fr; gap: 3rem; }
+      .esports-logo-col { position: static; flex-direction: row; flex-wrap: wrap; }
+      .esports-socials-panel { flex: 1; min-width: 260px; }
+      .esports-stats-strip { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    @media (max-width: 700px) {
+      .esports-container { padding: 3rem 1.5rem; }
+      .esports-hero { padding: 8rem 1.5rem 2.5rem; }
+      .montages-grid { grid-template-columns: 1fr; }
+      .esports-stats-strip { grid-template-columns: repeat(2, 1fr); }
+      .esports-logo-col { flex-direction: column; }
+      .esports-cta-block { flex-direction: column; }
+      .esports-games-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-logo">JN</div>
+    <ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="beatbox.html">Beatbox</a></li>
+<li><a href="editing.html">Editing</a></li>
+<li><a href="art.html">Art</a></li>
+<li><a href="cosplay.html">Cosplay</a></li>
+<li><a href="esports.html" class="active">Esports</a></li>
+<li><a href="achievements.html">Achievements</a></li>
+</ul>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="esports-hero">
+    <div class="esports-hero-bg-text">ESPORTS</div>
+    <p class="esports-hero-tag">— Gaming &amp; Esports · MRX Esports</p>
+    <h1>GAMING &amp; ESPORTS</h1>
+    <p class="esports-hero-sub">Founder. IGL. LAN Finalist. International Competitor. The battlefield is just another stage.</p>
+  </section>
+
+  <div class="esports-container">
+
+    <!-- ════════════════════════════════════════
+         IDENTITY: TEAM · ROLE · GAMES · LOGO
+    ════════════════════════════════════════ -->
+    <div class="esports-identity">
+
+      <!-- LEFT: Identity info -->
+      <div class="fade-in">
+
+        <!-- Team Name -->
+        <p class="esports-team-label">— Team</p>
+        <h2 class="esports-team-name">MRX ESPORTS</h2>
+
+        <!-- Role tags -->
+        <div class="esports-role-row">
+          <span class="esports-role-tag red">Founder</span>
+          <span class="esports-role-tag red">Co-Owner</span>
+          <span class="esports-role-tag gold">IGL</span>
+          <span class="esports-role-tag gold">Assaulter</span>
+          <span class="esports-role-tag red">International Competitor</span>
+        </div>
+
+        <!-- Games Played -->
+        <p class="esports-games-label">— Games Played</p>
+        <div class="esports-games-grid">
+          <div class="esports-game-card">
+            <span class="esports-game-icon">🔫</span>
+            <div class="esports-game-name">BGMI</div>
+            <div class="esports-game-level">Competitive</div>
+          </div>
+          <div class="esports-game-card">
+            <span class="esports-game-icon">🎯</span>
+            <div class="esports-game-name">PUBG Mobile</div>
+            <div class="esports-game-level">Tournament</div>
+          </div>
+          <div class="esports-game-card">
+            <span class="esports-game-icon">⚔️</span>
+            <div class="esports-game-name"></div>
+            <div class="esports-game-level">Ranked</div>
+          </div>
+          <div class="esports-game-card">
+            <span class="esports-game-icon">🌐</span>
+            <div class="esports-game-name"> Mobile</div>
+            <div class="esports-game-level">Competitive</div>
+          </div>
+        </div>
+
+        <!-- Bio -->
+        <p class="esports-bio-block">When I'm not creating art or dropping beats, I'm dominating the digital battlefield. As the Founder, Co-Owner, and In-Game Leader (IGL) of MRX Esports, I've spent years refining the tactical strategy, rapid communication, and high-pressure decision-making needed to lead competitive squads to the top. From representing India on the international stage under 100x and Mark4 Esports, to battling live on stage as a Pune LAN Grand Finalist, competitive gaming is core to my drive.</p>
+
+        <!-- Bullets -->
+        <ul class="esports-bullets">
+          <li>
+            <span class="e-bullet-icon">▸</span>
+            <span><strong style="color:#eee;">In-Game Leader (IGL) &amp; Frontline Assaulter</strong> — Tactical decision-making under pressure, leading squads from the front.</span>
+          </li>
+          <li>
+            <span class="e-bullet-icon">▸</span>
+            <span><strong style="color:#eee;">Founder &amp; Co-Owner of MRX Esports</strong> — Built and led the organisation from the ground up.</span>
+          </li>
+          <li>
+            <span class="e-bullet-icon">▸</span>
+            <span><strong style="color:#eee;">International Tournament Competitor</strong> — Represented India under 100x Esports &amp; Mark4 Esports on the global stage.</span>
+          </li>
+          <li>
+            <span class="e-bullet-icon">▸</span>
+            <span><strong style="color:#eee;">National LAN Grand Finalist</strong> — Competed live on stage at the Pune LAN Grand Finale.</span>
+          </li>
+          <li>
+            <span class="e-bullet-icon">▸</span>
+            <span><strong style="color:#eee;">Tier-1 Solo TDM Competitor</strong> — Tested raw mechanical skill against India's best pros.</span>
+          </li>
+        </ul>
+
+        <!-- CTAs -->
+        <div style="display:flex;gap:0.9rem;flex-wrap:wrap;">
+          <a href="https://www.instagram.com/mrx.esports_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="btn-red">📸 Follow MRX Esports</a>
+          <a href="https://youtube.com/@pnda1765?si=np_3YzWk-aeMIqkP" target="_blank" class="btn-gold">▶ Gaming YouTube</a>
+        </div>
+
+      </div>
+
+      <!-- RIGHT: Logo + Social links -->
+      <div class="esports-logo-col fade-in">
+
+        <!-- MRX Logo -->
+        <a href="https://www.instagram.com/mrx.esports_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" style="display:block;width:100%;">
+          <div class="mrx-logo-wrap">
+            <img src="images/mrx_logo.jpg" alt="MRX Esports Logo" class="mrx-logo-img"/>
+          </div>
+        </a>
+
+        <!-- Social Links Panel -->
+        <div class="esports-socials-panel">
+
+          <!-- Instagram — MRX Esports -->
+          <a href="https://www.instagram.com/mrx.esports_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="esports-social-link">
+            <div class="esports-social-icon instagram">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+            </div>
+            <div class="esports-social-meta">
+              <span class="esports-social-platform">Instagram · MRX Esports</span>
+              <span class="esports-social-handle">@mrx.esports_</span>
+            </div>
+            <span class="esports-social-arrow">↗</span>
+          </a>
+
+          <!-- YouTube — Gaming Channel -->
+          <a href="https://youtube.com/@pnda1765?si=np_3YzWk-aeMIqkP" target="_blank" class="esports-social-link">
+            <div class="esports-social-icon youtube">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+            </div>
+            <div class="esports-social-meta">
+              <span class="esports-social-platform">YouTube · Gaming Channel</span>
+              <span class="esports-social-handle">P Æ N D A</span>
+            </div>
+            <span class="esports-social-arrow">↗</span>
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- ════════════════════════════════════════
+         STATS STRIP
+    ════════════════════════════════════════ -->
+    <div class="esports-stats-strip fade-in">
+      <div class="esports-stat">
+        <span class="esports-stat-num">MRX</span>
+        <span class="esports-stat-label">Team Founded</span>
+      </div>
+      <div class="esports-stat">
+        <span class="esports-stat-num">IGL</span>
+        <span class="esports-stat-label">In-Game Leader</span>
+      </div>
+      <div class="esports-stat">
+        <span class="esports-stat-num">LAN</span>
+        <span class="esports-stat-label">Grand Finalist</span>
+      </div>
+      <div class="esports-stat">
+        <span class="esports-stat-num">T1</span>
+        <span class="esports-stat-label">TDM Competitor</span>
+      </div>
+      <div class="esports-stat">
+        <span class="esports-stat-num">🌍</span>
+        <span class="esports-stat-label">International Stage</span>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════
+         FEATURED MONTAGES & CHANNEL
+    ════════════════════════════════════════ -->
+    <div class="esports-section-header fade-in">
+      <p class="esports-section-eyebrow">— Gameplay</p>
+      <h2 class="esports-section-title">Montages &amp; Channel</h2>
+    </div>
+
+    <div class="montages-grid fade-in">
+
+      <a href="https://youtu.be/MLzouUV8kUQ?si=isFli9sZGlrbPSn8" target="_blank" class="montage-card">
+        <div class="montage-play">▶</div>
+        <div class="montage-meta">
+          <span class="montage-platform">🎬 YouTube · BGMI</span>
+          <span class="montage-title">Latest BGMI Gameplay Montage</span>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/C5r1ZI5v4fx/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" class="montage-card">
+        <div class="montage-play">▶</div>
+        <div class="montage-meta">
+          <span class="montage-platform">📸 Instagram · Reel</span>
+          <span class="montage-title">Instagram Competitive Reel</span>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/tv/CZ9jHIgAx5w/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" class="montage-card">
+        <div class="montage-play">▶</div>
+        <div class="montage-meta">
+          <span class="montage-platform">📸 Instagram · IGTV</span>
+          <span class="montage-title">Classic Tournament Montage</span>
+        </div>
+      </a>
+
+      <a href="https://youtube.com/@pnda1765?si=np_3YzWk-aeMIqkP" target="_blank" class="montage-card channel">
+        <div class="montage-play">
+          <svg viewBox="0 0 24 24" style="width:18px;height:18px;fill:white;"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        </div>
+        <div class="montage-meta">
+          <span class="montage-platform" style="color:#FF0000;">▶ YouTube · Channel</span>
+          <span class="montage-title">Official P Æ N D A Channel</span>
+        </div>
+      </a>
+
+    </div>
+
+    <!-- ════════════════════════════════════════
+         COMPETITIVE CAREER TIMELINE
+    ════════════════════════════════════════ -->
+    <div class="esports-section-header fade-in" style="margin-top:2rem;">
+      <p class="esports-section-eyebrow">— Journey</p>
+      <h2 class="esports-section-title">Competitive Career</h2>
+    </div>
+
+    <div class="esports-timeline fade-in">
+
+      <div class="esports-timeline-item">
+        <div class="esports-timeline-icon">🏢</div>
+        <div class="esports-timeline-body">
+          <span class="etag">Organisation · Ongoing</span>
+          <h3>MRX ESPORTS — FOUNDER &amp; CO-OWNER</h3>
+          <p>Built MRX Esports from the ground up — handling roster selection, team strategy, tournament registrations, and leadership as IGL. Leading every match from the front as the primary Assaulter and tactical brain.</p>
+        </div>
+      </div>
+
+      <div class="esports-timeline-item">
+        <div class="esports-timeline-icon">🌍</div>
+        <div class="esports-timeline-body">
+          <span class="etag">International Stage · Representation</span>
+          <h3>100X ESPORTS &amp; MARK4 ESPORTS</h3>
+          <p>Represented India on the international tournament stage competing under 100x Esports and Mark4 Esports — gaining high-level competitive experience and exposure against the world's best.</p>
+        </div>
+      </div>
+
+      <div class="esports-timeline-item">
+        <div class="esports-timeline-icon">🎮</div>
+        <div class="esports-timeline-body">
+          <span class="etag">LAN Event · Grand Finale</span>
+          <h3>PUNE LAN GRAND FINALIST</h3>
+          <p>Competed live on stage at the Pune LAN Grand Finale — one of the most high-pressure competitive environments in Indian mobile esports. Raw mechanical and tactical skill tested in front of a live audience.</p>
+        </div>
+      </div>
+
+      <div class="esports-timeline-item">
+        <div class="esports-timeline-icon">⚔️</div>
+        <div class="esports-timeline-body">
+          <span class="etag">Solo · Tier-1 Competition</span>
+          <h3>TIER-1 SOLO TDM TOURNAMENTS</h3>
+          <p>Competed in solo TDM (Team Deathmatch) tournaments against India's Tier-1 professional players — pushing raw individual mechanical skill to its absolute limits in 1v1 and small-format environments.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ════════════════════════════════════════
+         FOLLOW CTA
+    ════════════════════════════════════════ -->
+    <div class="esports-cta-block fade-in">
+      <img src="images/mrx_logo.jpg" alt="MRX Esports"/>
+      <div class="esports-cta-text">
+        <h3>FOLLOW MRX ESPORTS</h3>
+        <p>Stay up to date with tournament news, team updates, highlights, and gameplay content across Instagram and YouTube.</p>
+        <div class="esports-cta-btns">
+          <a href="https://www.instagram.com/mrx.esports_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="btn-red">📸 @mrx.esports_ on Instagram</a>
+          <a href="https://youtube.com/@pnda1765?si=np_3YzWk-aeMIqkP" target="_blank" class="btn-gold">
+            <svg viewBox="0 0 24 24" style="width:14px;height:14px;fill:currentColor;"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            Gaming YouTube
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <footer class="footer">
+    <div class="footer-logo">JN</div>
+    <p class="footer-tagline">Creating. Performing. Inspiring.</p>
+    <div class="footer-socials">
+      <a href="https://www.instagram.com/noahh_434" target="_blank">📸 @noahh_434</a>
+      <a href="https://www.instagram.com/panda.bbx21" target="_blank">🎤 @panda.bbx21</a>
+      <a href="https://www.instagram.com/noah_edits21" target="_blank">🎬 @noah_edits21</a>
+      <a href="https://www.instagram.com/mrx.esports_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">🎮 @mrx.esports_</a>
+      <a href="https://youtube.com/@pnda1765?si=np_3YzWk-aeMIqkP" target="_blank">▶ P Æ N D A (Gaming)</a>
+      <a href="https://youtu.be/ZwNWoFqNQ10" target="_blank">▶ Time Bomb (GBB 2026)</a>
+      <a href="mailto:noahj21221@gmail.com">✉️ noahj21221@gmail.com</a>
+    </div>
+    <p class="footer-copy">© 2026 Jonathan Noah. All rights reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
+<a href="#" class="scroll-top">↑</a>
+</body>
+</html>

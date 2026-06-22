@@ -1,0 +1,8 @@
+Added:
+- All page headings now match the Esports gradient style.
+- Premium animated section reveals.
+- Glassmorphism cards across the site.
+- Ambient background glow effects.
+- Scroll-to-top floating button.
+- Enhanced social icon animations.
+- Consistent premium visual identity throughout all tabs.

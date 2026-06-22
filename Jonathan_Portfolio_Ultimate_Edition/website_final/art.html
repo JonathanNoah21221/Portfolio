@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Art — Jonathan Noah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">JN</div>
+    <ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="beatbox.html">Beatbox</a></li>
+<li><a href="editing.html">Editing</a></li>
+<li><a href="art.html" class="active">Art</a></li>
+<li><a href="cosplay.html">Cosplay</a></li>
+<li><a href="esports.html">Esports</a></li>
+<li><a href="achievements.html">Achievements</a></li>
+</ul>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="page-hero-bg">ART</div>
+    <p class="page-hero-tag">— Every Surface is a Canvas</p>
+    <h1>ARTWORK</h1>
+    <p>Traditional, graffiti, ink, coloured pencil — an artist who loves to explore all forms.</p>
+  </section>
+
+  <div class="section-container">
+
+    <div class="fade-in" style="max-width:700px;margin-bottom:3.5rem;">
+      <p style="font-size:0.95rem;line-height:1.9;color:#aaa;">Jonathan's art spans a remarkable range — from hyper-realistic animal portraits in coloured pencil, to dramatic ink illustrations, vivid graffiti lettering on walls, and bold pop-art doodles. No medium is off limits. No subject is too complex. The art speaks for itself.</p>
+    </div>
+
+    <!-- ART TYPES -->
+    <div style="display:flex;flex-wrap:wrap;gap:0.6rem;margin-bottom:3rem;" class="fade-in">
+      <span class="event-badge">Coloured Pencil</span>
+      <span class="event-badge">Charcoal</span>
+      <span class="event-badge">Ink Illustration</span>
+      <span class="event-badge">Graffiti</span>
+      <span class="event-badge">Pop Art Doodle</span>
+      <span class="event-badge">Pencil Sketch</span>
+      <span class="event-badge">Wall Murals</span>
+    </div>
+
+    <!-- GALLERY -->
+    <div class="art-gallery fade-in">
+
+      <div class="art-item" onclick="openLightbox('images/art1.jpeg')">
+        <img src="images/art1.jpeg" alt="Tiger Eye — Coloured Pencil"/>
+        <div class="art-item-overlay"><p>Tiger Eye · Coloured Pencil</p></div>
+      </div>
+
+      <div class="art-item" onclick="openLightbox('images/art7.jpeg')">
+        <img src="images/art7.jpeg" alt="Batman vs Joker — Ink"/>
+        <div class="art-item-overlay"><p>Batman vs Joker · Ink Illustration</p></div>
+      </div>
+
+      <div class="art-item" onclick="openLightbox('images/art3.jpeg')">
+        <img src="images/art3.jpeg" alt="DANGER Doodle — Pop Art"/>
+        <div class="art-item-overlay"><p>DANGER · Pop Art Doodle</p></div>
+      </div>
+
+      <div class="art-item" onclick="openLightbox('images/art2.jpeg')">
+        <img src="images/art2.jpeg" alt="Joker Face — Charcoal"/>
+        <div class="art-item-overlay"><p>Dark Portrait · Charcoal</p></div>
+      </div>
+
+      <div class="art-item" onclick="openLightbox('images/art8.jpeg')">
+        <img src="images/art8.jpeg" alt="Macaw Parrot — Coloured"/>
+        <div class="art-item-overlay"><p>Macaw Parrot · Marker & Pencil</p></div>
+      </div>
+
+      <div class="art-item" onclick="openLightbox('images/art4.jpeg')">
+        <img src="images/art4.jpeg" alt="Dog Portrait — Pencil"/>
+        <div class="art-item-overlay"><p>Dog Portrait · Pencil</p></div>
+      </div>
+
+      <div class="art-item" onclick="openLightbox('images/art5.jpeg')">
+        <img src="images/art5.jpeg" alt="Tempest Moto Graffiti — Wall"/>
+        <div class="art-item-overlay"><p>Tempest Moto · Wall Graffiti</p></div>
+      </div>
+
+      <div class="art-item" onclick="openLightbox('images/art6.jpeg')">
+        <img src="images/art6.jpeg" alt="Tempest Moto — Full View"/>
+        <div class="art-item-overlay"><p>Tempest Moto · Full Wall View</p></div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <div class="lightbox-close" onclick="closeLightbox()">✕</div>
+    <img src="" id="lightbox-img" alt="Artwork"/>
+  </div>
+
+    <footer class="footer">
+    <div class="footer-logo">JN</div>
+    <p class="footer-tagline">Creating. Performing. Inspiring.</p>
+    <div class="footer-socials">
+      <a href="https://www.instagram.com/noahh_434" target="_blank">📸 @noahh_434</a>
+      <a href="https://www.instagram.com/panda.bbx21" target="_blank">🎤 @panda.bbx21</a>
+      <a href="https://www.instagram.com/noah_edits21" target="_blank">🎬 @noah_edits21</a>
+      <a href="https://www.instagram.com/mrx.esports_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">🎮 @mrx.esports_</a>
+      <a href="https://youtu.be/ZwNWoFqNQ10" target="_blank">▶ Time Bomb (GBB 2026)</a>
+      <a href="mailto:noahj21221@gmail.com">✉️ noahj21221@gmail.com</a>
+    </div>
+    <p class="footer-copy">© 2026 Jonathan Noah. All rights reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
+<a href="#" class="scroll-top">↑</a>
+</body>
+</html>
